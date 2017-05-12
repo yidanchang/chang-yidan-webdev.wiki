@@ -3,15 +3,15 @@ My name is Yidan Chang, an undergraduate student at Northeastern University, maj
 
 Though I'm an undergraduate, I still choose to take the graduate web course for challenging myself., I have learned Java, DrRacket, C++ programming, and I have done some class projects in the following:
 
-Tetris (DrRacket)
-Forbiddent Island (Java)
-Maze (Java)
-Free Cell (Java)
-Music Editor (Java)
+1. Tetris (DrRacket)
+2. Forbiddent Island (Java)
+3. Maze (Java)
+4. Free Cell (Java)
+5. Music Editor (Java)
+
 webdev : This repository is used to web development class, for designing web applicaiton and so on.
 
 Links:
-
-Hosted environment on Heroku : https://yidanchang-webdev-summer2017.herokuapp.com/
-Link to project : https://yidanchang-webdev-summer2017.herokuapp.com/project/index.html
-Link to assignment : https://yidanchang-webdev-summer2017.herokuapp.com/assignment/index.html
+1. Hosted environment on Heroku : https://yidanchang-webdev-summer2017.herokuapp.com/
+2. Link to project : https://yidanchang-webdev-summer2017.herokuapp.com/project/index.html
+3. Link to assignment : https://yidanchang-webdev-summer2017.herokuapp.com/assignment/index.html
