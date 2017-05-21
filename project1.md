@@ -6,7 +6,7 @@ Moreover, the users could invite other friends on other social media.
              
 
 ### d. Problem Statement ###
-This web application is to help job-hunters to find jobs, and help job-employers or headhunters to find the candidates to fill their empty positions for their company.      
+This web application is to help job-hunters to find jobs, and help job-employers or headhunters to find the candidates to fill their empty positions for their company, especially for those just graduated students.      
 How do job-hunters search for the jobs?      
 How do job-hunters apply the jobs?        
 How do job-employers or headhunters submit the job postings?        
