@@ -4,7 +4,7 @@ while logged in as "a", navigate to follow "b", then show in "a"'s profile that 
                                     
 2. the user to domain relations and how to test them                        
                          
-while logged in as "a", search for a job, navigate to a job detail, and there will be available to mark the movie as favorite, then show in "a"'s profile that will show "a" has marked a job as favorite
+while logged in as "a", "a" could create, edit, delete a job posting. Also, "a" could search for a job and read it for details.
 
                                        
 
