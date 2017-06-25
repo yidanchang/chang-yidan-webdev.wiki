@@ -5,28 +5,24 @@ There is only one user called employer, who could be registered or connected wit
       
 For the job postings, the users could search the job postings by keywords of job_position to get the list of results of the related postings, and they could access to the details on the right hand side. Also, they could click the link of the username to access to the posting list of that user and see more details of the postings.              
 
-In addition, there are anonymous users as well, where the differences are that they could view the page and use the search bar to search specific information and get the list of the results, but when they want to click the title, there will be a pop up window to ask for registration or log-in. For the logged-in users, they could view the details of the search results and apply for the jobs.        
-Moreover, the users could invite other friends on other social media.                
-             
-
+In addition, there are anonymous users as well, where the differences are that they could search by indeeed and also search the posting by the keywords of the job_position to get the list of the related results and the details in the right hand side of that page.      
+                             
+                 
 ### d. Problem Statement ###
 This web application is to help job-hunters to find jobs, and help job-employers or headhunters to find the candidates to fill their empty positions for their company, especially for those just graduated students.      
-How do job-hunters search for the jobs?      
-How do job-hunters apply the jobs?        
-How do job-employers or headhunters submit the job postings?        
-             
-
+How do job-employers post the jobs?      
+How do job-hunters search the jobs?                     
+                                      
+                                
 ### e. Proposed Solution ###
-The job-hunter register as a job-hunter and improve his profile, especially major (field). The job-hunter could search location or field/major for key words to get the list of job postings as results. They could mark as favorites and in the profile, they could get list of favorites and also recommendation list of related favorites or major.          
-The job-hunter apply the jobs by his resume chosen from his computer or he could upload his resume in the profile and submit the application directly using the resume in the profile.          
-The job-employers could submit the job postings, adding the filter by location and fields/majors, and after they found the candidates to fill the job positions, they should delete the corresponding postings. The headhunter could be authorized by the job-employers and replace the job-employers to post the job postings to find the candidates and provide the chosen candidates for the job-employers.         
+The job-hunter just acts as anonymous uses to search the postings by keywords of the job title and get the related results and details, so that they could contact with the employers by themselves to find a job.                        
+The job-employers could submit the job postings, and they could search other employers as friends to follow, whihc is helpful to compare themselves with others. Also, after they found the candidates to fill the job positions, they should delete the corresponding postings. 
                
-
+                             
 f. Potential domain objects (>= 3)
 Job postings: the employer post them, including the job position, job related major, job location, job description, job salaries
 Job applications: the job-hunters submit the application with their resume chosen from the computer (doc or pdf documents)
-Categories by location or jobs: the list of jobs that could be classified into the location information or fields
-Lists of favorites: including the job postings that marked as favorite before         
+Following list: the list of friends list of the followings and followers         
               
 
 ### g. Potential human users for domain (>= 3) ###
@@ -44,22 +40,20 @@ Headhunter user: 1. Post the job positions authorizing by the company; 2. To fil
         
 
 ### i. Relations with other users (>= 2) ###
-Job-hunter user: 1. follow the employer users; 2, follow the headhunter users; 3. invite friends as job-hunter users       
-Employer user: 1. follow the job-hunter users; 2. follow the headhunter users       
-Headhunter user: 1. follow the job-hunter users; 2. follow the headhunter users         
+Job-hunter user: 1. follow the employer users; 2, follow the headhunter users; 3. follow the job-hunter users       
+Employer user: 1. follow the job-hunter users; 2. follow the headhunter users  3. follow the employer users     
+Headhunter user: 1. follow the job-hunter users; 2. follow the headhunter users  3. follow the employer users      
                
 
 ### j. Relations with domain objects (>= 2) ###
-Job-hunter user: 1. marks job postings as favorite; 2. submits/cancel job applications; 3. search the categories by locations and fields            
-Employer user: 1. CRUD job postings; 2. download job applications; 3. filter into the categories by locations and fields           
-Headhunter user: 1. CRUD job postings; 2. download job applications; 3. filter into the categories by locations and fields          
+Job-hunter user: 1. marks job postings as favorite; 2. search the postings by keywords; 3. read the postings in details            
+Employer user: 1. CRUD job postings; 2. read other users' postings; 3. search the job postings by keywords           
+Headhunter user: 1. CRUD job postings; 2. read other users' postings; 3. search the job postings by keywords           
 	    
 
 ### k. Relations with other domain objects (>= 2) ###
-Job postings: 1. a job postings has many job applications; 2. a job postings is filtered into the categories by location and fields; 3. a job postings could be in many lists of favorites           
-Job applications: 1. a job application (resume) could be submitted to many job postings; 2. a job application could be mark as favorite into the list of favorites             
-Categories classified into location and fields: 1. the categories including the job postings filtered by location and fields; 2. the categories could be in the list of favorites           
-List of favorites: 1. the list of favorites could have job postings; 2. the list of favorites could have job applications; 3. the list of favorites could have categories classified into location and fields
+Job postings: 1. a job postings has many job applications; 2. a job postings is filtered into the categories by location and fields;                               
+List of followers and followers: the list of followers and followings could have users;
 
 
 
