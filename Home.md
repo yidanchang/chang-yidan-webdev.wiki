@@ -13,5 +13,5 @@ webdev : This repository is used to web development class, for designing web app
 
 Links:
 1. Hosted environment on Heroku : https://yidanchang-webdev-summer2017.herokuapp.com/
-2. Link to project : https://yidanchang-webdev-summer2017.herokuapp.com/project/index.html
+2. Link to project : http://yidanchang-webdev-summer2017.herokuapp.com/project/index.html
 3. Link to assignment : https://yidanchang-webdev-summer2017.herokuapp.com/assignment/index.html
